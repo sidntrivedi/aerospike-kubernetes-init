@@ -4,6 +4,7 @@
 # Build the akoinit binary
 FROM --platform=$BUILDPLATFORM golang:1.26@sha256:b27fde63cc160f04a81cf7cf43c6560b47d736a1f0e3babe17745e8fbdff198d AS builder
 
+
 # OS and Arch args
 ARG TARGETOS
 ARG TARGETARCH
